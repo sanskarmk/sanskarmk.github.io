@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanskar Khandelwal · AI platform engineer</title>
+<meta name="description" content="Sanskar Khandelwal: technical lead and forward deployed engineer building agent platforms, MCP servers and document pipelines that run in production.">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:title" content="Sanskar Khandelwal · AI platform engineer">
+<meta property="og:description" content="Agent platforms, MCP servers and document pipelines that run in production.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Home"><span>SK</span></a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#numbers">Numbers</a>
+    <a href="#projects">Projects</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact" class="pill">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow mono">Hyderabad, India · open to FDE &amp; AI platform roles</p>
+    <h1>Sanskar<br><span class="grad">Khandelwal</span></h1>
+    <p class="typed mono" aria-live="off"><span id="typed">Technical Lead</span><i class="caret"></i></p>
+    <p class="lead">I build the part of AI that has to <strong>work on a Tuesday afternoon with real customers waiting</strong>: agent platforms, MCP servers and document pipelines that run in production, behind SSO, with an audit trail.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See projects</a>
+      <a class="btn" href="https://github.com/sanskarmk" rel="noopener">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/sanskarmk" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+  <section class="about reveal">
+    <p>Almost four years at <a href="https://cognida.ai" rel="noopener">Cognida.ai</a>. I'm the core architect of an AI workflow platform, and I also work as a Forward Deployed Engineer, taking things from a whiteboard sketch through security review to live operations. I'm now deepening the theory with an <strong>M.Tech in AI &amp; ML at BITS Pilani</strong>.</p>
+  </section>
+
+  <section id="work">
+    <h2 class="reveal"><span class="mono">01</span> What I work on</h2>
+    <div class="grid three">
+      <article class="card spot reveal"><h3>Agentic systems</h3><p>LLM agents with tool calling, LangGraph workflows, human-in-the-loop approvals, sandboxed code execution, and agent evaluation (deterministic checks plus LLM-as-judge).</p></article>
+      <article class="card spot reveal"><h3>MCP &amp; integrations</h3><p>Model Context Protocol servers and clients, delegated OAuth, Microsoft Graph, enterprise SaaS connectors. Co-built a library of <strong>44 production MCP servers</strong>.</p></article>
+      <article class="card spot reveal"><h3>Document intelligence</h3><p>OCR, OpenCV, ML extraction, RAG over contracts, knowledge-graph ingestion into Neo4j, and X9/ICL check-file generation at real volume.</p></article>
+      <article class="card spot reveal"><h3>Security for AI systems</h3><p>Prompt-injection threat modeling, RestrictedPython sandboxes, secrets in Key Vault, security remediation, Entra ID / Okta / Keycloak SSO and RBAC.</p></article>
+      <article class="card spot reveal"><h3>Platform engineering</h3><p>Django and React/TypeScript backends, PostgreSQL schema design, Redis queues, Docker, Azure Pipelines and AWS (EKS, Step Functions, Lambda). I own a dev-to-prod release train.</p></article>
+      <article class="card spot reveal"><h3>Forward deployed work</h3><p>Requirements, wireframes, build, UAT, production. I own delivery end to end, from the first conversation to the on-call rotation.</p></article>
+    </div>
+  </section>
+
+  <section id="numbers">
+    <h2 class="reveal"><span class="mono">02</span> Production in numbers</h2>
+    <div class="grid four">
+      <div class="stat reveal"><b data-count="44">44</b><span>MCP servers built with a 4-dev team</span></div>
+      <div class="stat reveal"><b data-count="190" data-suffix="+">190+</b><span>PRs authored across 7 repos</span></div>
+      <div class="stat reveal"><b data-count="4350" data-prefix="~">~4,350</b><span>documents processed automatically every month</span></div>
+      <div class="stat reveal"><b data-count="98.5" data-suffix="%" data-decimals="1">98.5%</b><span>automated match rate on documents</span></div>
+    </div>
+  </section>
+
+  <section id="now">
+    <h2 class="reveal"><span class="mono">03</span> Right now</h2>
+    <ul class="now reveal">
+      <li>Building an <strong>agent that drafts customer emails</strong>: LangGraph on AWS EKS, a read-only MCP server for business data, Okta SSO, and a human who reviews and sends every message.</li>
+      <li>Evolving <strong>ZunoFlow</strong>: sandboxed custom nodes, subflows, approvals over email, Neo4j knowledge-graph ingestion, Claude API integration.</li>
+      <li><strong>M.Tech AI &amp; ML</strong> at BITS Pilani, currently into NLP, computer vision and reinforcement learning.</li>
+      <li>Exploring <strong>evaluation layers for agents</strong> and local LLM observability.</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2 class="reveal"><span class="mono">04</span> Open source &amp; side projects</h2>
+    <div class="grid two">
+      <a class="card spot link reveal" href="https://github.com/sanskarmk/smart_setter" rel="noopener">
+        <span class="tag mono">PHP · SQLite / PostgreSQL</span>
+        <h3>smart_setter</h3>
+        <p>Question-paper generator: a tagged question bank, per-course blueprints and one-click randomised 70-mark papers. Runs on SQLite out of the box, PostgreSQL via <code>.env</code>, with tests and CI.</p>
+        <span class="go mono">View on GitHub →</span>
+      </a>
+      <a class="card spot link reveal" href="https://github.com/sanskarmk/NutritionTracker" rel="noopener">
+        <span class="tag mono">JavaScript</span>
+        <h3>NutritionTracker</h3>
+        <p>A JavaScript nutrition tracker.</p>
+        <span class="go mono">View on GitHub →</span>
+      </a>
+    </div>
+    <p class="muted reveal">Next up, published as each one ships: an MCP server starter kit, a sandbox for running LLM-written Python safely, a prompt-injection lab, and an agent evaluation harness.</p>
+  </section>
+
+  <section id="stack">
+    <h2 class="reveal"><span class="mono">05</span> Stack</h2>
+    <div class="stack reveal">
+      <div><h4 class="mono">Languages &amp; frameworks</h4><p class="chips"><span>Python</span><span>Django</span><span>FastAPI</span><span>Flask</span><span>TypeScript</span><span>JavaScript</span><span>React</span><span>Redux</span><span>Java</span><span>C++</span></p></div>
+      <div><h4 class="mono">Data &amp; infra</h4><p class="chips"><span>PostgreSQL</span><span>Redis</span><span>Neo4j</span><span>MongoDB</span><span>MySQL</span><span>Docker</span><span>Linux</span><span>Git</span><span>AWS</span><span>Azure</span></p></div>
+      <div><h4 class="mono">AI</h4><p class="chips"><span>Claude API</span><span>MCP</span><span>LangGraph</span><span>RAG</span><span>Qdrant</span><span>Chroma</span><span>OCR / OpenCV</span><span>Fine-tuning</span></p></div>
+      <div><h4 class="mono">Cloud &amp; identity</h4><p class="chips"><span>EKS</span><span>RDS</span><span>Step Functions</span><span>Lambda</span><span>Azure DevOps</span><span>Key Vault</span><span>Cloudflare Workers</span><span>Entra ID</span><span>Okta</span><span>Keycloak</span><span>OAuth 2.0</span></p></div>
+    </div>
+  </section>
+
+  <section id="more">
+    <h2 class="reveal"><span class="mono">06</span> Certifications &amp; beyond work</h2>
+    <div class="grid two">
+      <div class="card reveal">
+        <h3>Certifications</h3>
+        <ul class="plain">
+          <li>Claude Certified Architect, Foundations</li>
+          <li>Building with the Claude API</li>
+          <li>Introduction to Model Context Protocol</li>
+          <li>Introduction to Agent Skills</li>
+          <li>Claude Code in Action</li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3>Beyond the day job</h3>
+        <ul class="plain">
+          <li><strong>Memorialize.in</strong>: a small venture making personalised 3D-printed keepsakes, with a serverless Cloudflare Workers backend and Telegram order intake.</li>
+          <li>Planning an offline-first café POS in Flask with Indian GST billing.</li>
+          <li>Represented Maharashtra at the national level in badminton (2015, 2017).</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted reveal">Coursework notes and experiments for the M.Tech: <a href="https://github.com/sanskarmk/NLP_Midsem" rel="noopener">NLP</a> · <a href="https://github.com/sanskarmk/Study-DRL" rel="noopener">reinforcement learning</a> · <a href="https://github.com/sanskarmk/CV_Midsem" rel="noopener">computer vision</a> · <a href="https://github.com/sanskarmk?tab=repositories" rel="noopener">all repos</a></p>
+  </section>
+
+  <section id="contact" class="contact reveal">
+    <h2><span class="mono">07</span> Let's talk</h2>
+    <p>Hiring for a forward deployed or AI platform role, or building something agentic that has to be reliable? The quickest way to reach me is LinkedIn.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://linkedin.com/in/sanskarmk" rel="noopener">Message on LinkedIn</a>
+      <a class="btn" href="https://github.com/sanskarmk" rel="noopener">github.com/sanskarmk</a>
+    </div>
+  </section>
+</main>
+
+<footer><span class="mono">© 2026 Sanskar Khandelwal</span></footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
