@@ -1,17 +1,10 @@
-# sanskarmk.github.io
+# Sanskar Khandelwal — portfolio
 
-Personal portfolio, a single static page (HTML, CSS and a little vanilla JS). No build step.
+Static site: HTML + CSS + vanilla JS, no build step. Smooth scroll uses Lenis from a CDN (site still works without it).
 
-Live at https://sanskarmk.github.io
+Run locally: `python3 -m http.server 8000` then open http://localhost:8000
 
-## Run locally
+Deploy: push these files to the root of the `sanskarmk/sanskarmk.github.io` repo (branch `main`). Pages serves it at https://sanskarmk.github.io.
 
-```bash
-python3 -m http.server 8000   # then open http://localhost:8000
-```
-
-## Notes
-
-- Content stays visible without JavaScript; the scroll reveal, count-up, typed role line and cursor light are enhancements.
-- All motion is switched off when the visitor's system asks for reduced motion.
-- Edit the copy in `index.html`, colours in the `:root` block of `assets/style.css`.
+Edit copy in `index.html`, colours in the `:root` / `[data-theme="dark"]` blocks of `assets/style.css`.
+Effects are off under `prefers-reduced-motion`.
